@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Springfield Hockey Academy</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #0b1f1a; color: white; }
+    header { background: #123d34; padding: 20px; text-align: center; }
+    nav { display: flex; justify-content: center; gap: 20px; background: #0f2e27; padding: 10px; }
+    nav a { color: white; text-decoration: none; font-weight: bold; }
+    section { padding: 40px; max-width: 1000px; margin: auto; }
+    h1, h2 { color: #6ee7b7; }
+    .card { background: #123d34; padding: 20px; margin: 15px 0; border-radius: 10px; }
+    footer { text-align: center; padding: 20px; background: #0f2e27; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Springfield Hockey Academy</h1>
+  <p>15U–18U AAA Boys Hockey | Springfield, MI</p>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#schedule">Daily Schedule</a>
+  <a href="#curriculum">Curriculum</a>
+  <a href="#teams">Teams</a>
+</nav>
+
+<section id="about">
+  <h2>About the Academy</h2>
+  <div class="card">
+    <p>Springfield Hockey Academy develops elite athletes through integrated hockey training, academics, strength & conditioning, and nutrition.</p>
+    <p>Facility includes gym, 2 ice sheets, turf field, classroom, locker rooms, and chef-prepared meals twice daily.</p>
+  </div>
+</section>
+
+<section id="schedule">
+  <h2>Daily Schedule</h2>
+  <div class="card">
+    <ul>
+      <li>6:30 AM – Breakfast</li>
+      <li>7:15 AM – Strength Training</li>
+      <li>8:10 AM – Skill Development</li>
+      <li>9:30 AM – Academics</li>
+      <li>12:30 PM – Lunch</li>
+      <li>1:15 PM – Recovery</li>
+      <li>2:00 PM – Team Practice</li>
+      <li>3:30 PM – Video Session</li>
+      <li>4:15 PM – Turf Training</li>
+      <li>5:15 PM – Optional Skills</li>
+    </ul>
+  </div>
+</section>
+
+<section id="curriculum">
+  <h2>Development Curriculum</h2>
+  <div class="card">
+    <h3>On-Ice Development</h3>
+    <p>Skating, puck skills, scoring, hockey IQ</p>
+    <h3>Strength & Conditioning</h3>
+    <p>Age-specific athletic development programs</p>
+    <h3>Mental Performance</h3>
+    <p>Confidence, focus, and performance habits</p>
+    <h3>Nutrition</h3>
+    <p>2 meals/day + performance education</p>
+  </div>
+</section>
+
+<section id="teams">
+  <h2>Teams</h2>
+  <div class="card">
+    <p>15U, 16U, 18U AAA</p>
+    <p>Roster: 18 skaters, 2 goalies per team</p>
+    <p>Uniforms: Dark Green, Black, White</p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Springfield Hockey Academy</p>
+</footer>
+
+</body>
+</html>
